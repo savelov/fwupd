@@ -63,4 +63,5 @@ fu_lxs_touch_sw47702_firmware_class_init(FuLxsTouchSw47702FirmwareClass *klass)
 {
 	FuFirmwareClass *firmware_class = FU_FIRMWARE_CLASS(klass);
 	firmware_class->parse = fu_lxs_touch_sw47702_firmware_parse;
+	fu_firmware_set_size_max(firmware_class, FU_LXS_TOUCH_SW47702_FLASH_SIZE);
 }

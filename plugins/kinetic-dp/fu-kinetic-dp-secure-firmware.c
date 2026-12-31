@@ -284,5 +284,6 @@ fu_kinetic_dp_secure_firmware_class_init(FuKineticDpSecureFirmwareClass *klass)
 	fu_firmware_add_image_gtype(firmware_class, FU_TYPE_FIRMWARE);
 	firmware_class->parse = fu_kinetic_dp_secure_firmware_parse;
 	firmware_class->export = fu_kinetic_dp_secure_firmware_export;
-	fu_firmware_set_size_max(firmware_class, 16 * FU_MB);
+	/* app firmware is always 1MiB, and the ISP driver is variable size but much smaller */
+	fu_firmware_set_size_max(firmware_class, 2 * STD_FW_PAYLOAD_SIZE);
 }

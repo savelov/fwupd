@@ -63,5 +63,5 @@ fu_ep963x_firmware_class_init(FuEp963xFirmwareClass *klass)
 	FuFirmwareClass *firmware_class = FU_FIRMWARE_CLASS(klass);
 	firmware_class->validate = fu_ep963x_firmware_validate;
 	firmware_class->parse = fu_ep963x_firmware_parse;
-	fu_firmware_set_size_max(firmware_class, 32 * FU_MB);
+	fu_firmware_set_size_max(firmware_class, FU_EP963_FIRMWARE_SIZE);
 }

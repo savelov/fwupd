@@ -610,7 +610,7 @@ fu_bnr_dp_firmware_class_init(FuBnrDpFirmwareClass *klass)
 	firmware_class->export = fu_bnr_dp_firmware_export;
 	firmware_class->parse = fu_bnr_dp_firmware_parse;
 	firmware_class->write = fu_bnr_dp_firmware_write;
-	fu_firmware_set_size_max(firmware_class, 16 * FU_MB);
+	fu_firmware_set_size_max(firmware_class, FU_BNR_DP_FIRMWARE_SIZE_MAX);
 }
 
 FuFirmware *

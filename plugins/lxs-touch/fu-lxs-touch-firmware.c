@@ -88,6 +88,6 @@ fu_lxs_touch_firmware_class_init(FuLxsTouchFirmwareClass *klass)
 {
 	FuFirmwareClass *firmware_class = FU_FIRMWARE_CLASS(klass);
 	firmware_class->parse = fu_lxs_touch_firmware_parse;
-	fu_firmware_set_size_max(firmware_class, 4 * FU_MB);
+	fu_firmware_set_size_max(firmware_class, FU_LXS_TOUCH_FW_SIZE_BOOT_APP);
 	fu_firmware_set_images_max(firmware_class, 2048);
 }

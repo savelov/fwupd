@@ -74,5 +74,5 @@ fu_parade_usbhub_firmware_class_init(FuParadeUsbhubFirmwareClass *klass)
 	firmware_class->convert_version = fu_parade_usbhub_firmware_convert_version;
 	firmware_class->validate = fu_parade_usbhub_firmware_validate;
 	firmware_class->parse = fu_parade_usbhub_firmware_parse;
-	fu_firmware_set_size_max(firmware_class, 4 * FU_MB);
+	fu_firmware_set_size_max(firmware_class, FU_PARADE_USBHUB_SPI_ROM_SIZE);
 }
